@@ -1,6 +1,10 @@
-## Environment
-Machine: one linux server with an Intel(R) Xeon(R) CPU E5-2630 v4 @ 2.20GHz
-with 64GB central memory
+## Environment for installations and running:
+Machine: one single linux server
 Database version: PostgreSQL 9.6.3
 Required libraries: Java 8
-Required softwares: PostgreSQL, Matlab
+Required database engine: PostgreSQL
+
+## Source code download
+The code lies in a public Github repository [here](https://github.com/thuwuyinjun/Data citation demo).
+You can download the source code by executing the following command in the linux terminal (suppose the project is going to be stored in /path/to/project):
+`/path/to/project$ git clone https://github.com/thuwuyinjun/Data_citation_demo.git`
